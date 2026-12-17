@@ -1,0 +1,8 @@
+<div class="grid-wrapper">
+  <button (click)="resetColState()" style="margin-bottom: 1rem">reset column state</button>
+  <igx-grid #grid1 [data]="data()" [autoGenerate]="false" width="600px" [moving]="true" [igxGridState]="options">
+    <igx-column field="id" width="200px" [resizable]="true"></igx-column>
+    <igx-column field="name" width="200px" [resizable]="true"></igx-column>
+    <igx-column field="description" width="200px" [resizable]="true"></igx-column>
+  </igx-grid>
+</div>
